@@ -8,3 +8,6 @@
 
 - [x] Offre en carte avec Annuel / Mensuel, essai secondaire et achat blanc en dessous.
 - [x] Icône Mes documents à droite du bouton Pro, vérifiée sur ordinateur et téléphone.
+
+- [ ] Offre en carte plein écran.
+- [ ] Écran d’accès inspiré de la capture, sans Apple ni Ignorer ; simulation confirmée, choix du formulaire à confirmer.
