@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the Batipilot prototype on TanStack Start with feature modules under `src/features/batipilot`; this keeps UI reusable for a production implementation.
+- Keep simulation state in a dedicated React provider and financial/parser logic in pure modules; never treat the demo as real authentication, AI, billing or email delivery.
+- Keep prototype data in memory only, with a visible reset-on-refresh notice; production persistence must use Lovable Cloud rather than browser storage.
