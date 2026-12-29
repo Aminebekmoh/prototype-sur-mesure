@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 export function Offer({ onChoose, onClose, signedIn = false }: { onChoose: (plan: 'trial' | 'paid') => void; onClose: () => void; signedIn?: boolean }) {
   const [annual, setAnnual] = useState(false);
   return <div className="offer-page">
-    <header className="offer-header"><span className="wordmark">batipilot<span> IA</span></span><span className="demo-pill">Prototype de démonstration</span><button className="icon-button" aria-label="Fermer l’offre" onClick={onClose}><X size={22} /></button></header>
+    <header className="offer-header"><span className="wordmark">batipilot<span> IA</span></span><button className="icon-button" aria-label="Fermer l’offre" onClick={onClose}><X size={22} /></button></header>
     <main className="offer-main">
       <div className="offer-topline"><span className="eyebrow">MOINS D’ADMINISTRATIF. PLUS DE CHANTIER.</span><span className="offer-step">Votre nouvel assistant <ChevronRight size={14}/></span></div>
       <div className="offer-actions"><Button className="white-button" size="lg" onClick={() => onChoose('paid')}>Acheter un compte <ArrowRight size={17}/></Button><Button variant="outline" size="lg" onClick={() => onChoose('trial')}>Essayer 7 jours</Button></div>
