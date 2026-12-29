@@ -5,3 +5,6 @@
 - [x] Tests des règles et vérification du parcours sur ordinateur et téléphone.
 - Quota de l’offre payante : à préciser par l’utilisateur, sans chiffre inventé.
 - [x] Chat visible sans catalogue : carte rouge, saisie et voix redirigées vers le tableau.
+
+- [x] Offre en carte avec Annuel / Mensuel, essai secondaire et achat blanc en dessous.
+- [x] Icône Mes documents à droite du bouton Pro, vérifiée sur ordinateur et téléphone.
